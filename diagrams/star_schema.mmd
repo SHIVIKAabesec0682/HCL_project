@@ -1,0 +1,41 @@
+erDiagram
+    DIM_STUDENT ||--o{ FACT_STUDENT_PERFORMANCE : "has performance in (1:N)"
+    DIM_SUBJECT ||--o{ FACT_STUDENT_PERFORMANCE : "is evaluated in (1:N)"
+
+    DIM_STUDENT {
+        VARCHAR2_20 student_id PK "Unique student identifier (STU001-STU120)"
+        VARCHAR2_100 student_name "Standardized full name (Title Case)"
+        VARCHAR2_20 class_section "Section code (CS-A, CS-B, IT-A, IT-B)"
+        CHAR_1 gender "M or F"
+        VARCHAR2_15 academic_year "2025-26"
+        VARCHAR2_20 semester "Sem-4"
+        VARCHAR2_20 enrollment_status "ACTIVE"
+        TIMESTAMP created_at "Audit creation timestamp"
+    }
+
+    DIM_SUBJECT {
+        VARCHAR2_20 subject_id PK "Unique subject code (SUB101-SUB105)"
+        VARCHAR2_100 subject_name "Subject title"
+        NUMBER_2 credits "Course credits (3 or 4)"
+        NUMBER_5_2 max_marks "Maximum score (100)"
+        VARCHAR2_100 faculty_name "Course instructor"
+        TIMESTAMP created_at "Audit creation timestamp"
+    }
+
+    FACT_STUDENT_PERFORMANCE {
+        VARCHAR2_20 performance_id PK "Surrogate fact key (PERF0001-PERF0600)"
+        VARCHAR2_20 student_id FK "FK to DIM_STUDENT.student_id"
+        VARCHAR2_20 subject_id FK "FK to DIM_SUBJECT.subject_id"
+        VARCHAR2_30 exam_type "END_TERM"
+        DATE exam_date "Assessment date (2026-04-15)"
+        NUMBER_5_2 marks_obtained "Cleaned numeric score (0.00 - 100.00)"
+        CHAR_1 is_absent "Y if AB/Absent/NULL, else N"
+        CHAR_1 marks_anomaly_flag "Y if out-of-range raw mark capped, else N"
+        NUMBER_4 total_classes "Scheduled sessions conducted"
+        NUMBER_4 classes_attended "Sessions attended by student"
+        NUMBER_5_2 attendance_pct "ROUND((classes_attended/total_classes)*100, 2)"
+        CHAR_1 low_attendance_flag "Y if attendance_pct < 75.00, else N"
+        VARCHAR2_5 final_grade "A+, A, B, C, D, F, DET, or AB"
+        VARCHAR2_30 result_status "PASS or FAIL (ABSENT / LOW ATTENDANCE / LOW MARKS)"
+        TIMESTAMP last_evaluated_at "Timestamp of SP_COMPUTE_STUDENT_GRADES run"
+    }

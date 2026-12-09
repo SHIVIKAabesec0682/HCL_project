@@ -1,0 +1,13 @@
+relationship 5b62bbbd-1c53-46b2-b561-97dc4ab1c28a
+	joinOnDateBehavior: datePartOnly
+	fromColumn: fact_student_performance.exam_date
+	toColumn: LocalDateTable_106e32e5-299b-4e63-8af9-a1188f243029.Date
+
+relationship AutoDetected_9dea3a00-2d8d-4461-a155-7312fba5a92d
+	fromColumn: fact_student_performance.subject_id
+	toColumn: dim_subject.subject_id
+
+relationship AutoDetected_9c5263de-8787-4c0a-9b67-69fb1b029a06
+	fromColumn: fact_student_performance.student_id
+	toColumn: dim_student.student_id
+

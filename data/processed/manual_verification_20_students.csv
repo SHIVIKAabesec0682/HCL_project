@@ -1,0 +1,21 @@
+student_id,student_name,class_section,subject_id,subject_name,edge_case_category,marks_obtained,is_absent,attendance_pct,Expected_Manual_Grade,Pipeline_Grade,Expected_Status,Pipeline_Status,Subject_RANK,Subject_DENSE_RANK,Overall_Total_500,Overall_RANK,Overall_DENSE_RANK,Verification_Result
+STU001,Kunal Patel,CS-A,SUB103,Python Programming,Regular Pass (A+),95.0,N,93.33,A+,A+,PASS,PASS,1,1,435.4,13,10,PASS
+STU031,Suresh Chopra,CS-B,SUB102,Database Systems,Regular Pass (A),84.0,N,86.67,A,A,PASS,PASS,26,16,330.7,71,67,PASS
+STU061,Harsh Joshi,IT-A,SUB104,Data Structures,Regular Pass (B),74.0,N,83.33,B,B,PASS,PASS,39,33,384.3,38,35,PASS
+STU091,Ayaan Tiwari,IT-B,SUB105,Statistics,Regular Pass (C),65.0,N,80.0,C,C,PASS,PASS,76,59,411.0,19,16,PASS
+STU002,Aadhya Malhotra,CS-A,SUB101,Mathematics,Borderline Att 75.00% Pass (D),54.0,N,75.0,D,D,PASS,PASS,94,77,390.7,31,28,PASS
+STU003,Shaurya Chatterjee,CS-A,SUB101,Mathematics,Borderline Low Att 74.80% (DET),88.0,N,74.8,DET,DET,FAIL (LOW ATTENDANCE),FAIL (LOW ATTENDANCE),N/A,N/A,359.6,57,53,PASS
+STU032,Aishwarya Tiwari,CS-B,SUB102,Database Systems,Low Attendance 73.33% (DET),76.0,N,73.33,DET,DET,FAIL (LOW ATTENDANCE),FAIL (LOW ATTENDANCE),N/A,N/A,321.0,81,77,PASS
+STU062,Kritika Chatterjee,IT-A,SUB103,Python Programming,Low Attendance High Marks (DET),92.0,N,66.67,DET,DET,FAIL (LOW ATTENDANCE),FAIL (LOW ATTENDANCE),N/A,N/A,442.5,9,6,PASS
+STU092,Aditi Malhotra,IT-B,SUB104,Data Structures,Low Attendance 58.33% (DET),58.0,N,58.33,DET,DET,FAIL (LOW ATTENDANCE),FAIL (LOW ATTENDANCE),N/A,N/A,317.4,85,81,PASS
+STU004,Diya Singh,CS-A,SUB102,Database Systems,Absent Token 'AB',0.0,Y,83.33,AB,AB,FAIL (ABSENT),FAIL (ABSENT),N/A,N/A,293.1,99,95,PASS
+STU033,Dev Agarwal,CS-B,SUB103,Python Programming,Absent Token 'Absent',0.0,Y,80.0,AB,AB,FAIL (ABSENT),FAIL (ABSENT),N/A,N/A,259.9,115,111,PASS
+STU063,Ishaan Iyer,IT-A,SUB104,Data Structures,Absent Token NULL/Empty,0.0,Y,76.67,AB,AB,FAIL (ABSENT),FAIL (ABSENT),N/A,N/A,284.8,102,98,PASS
+STU093,Aditya Malhotra,IT-B,SUB105,Statistics,Absent Token Whitespace + Low Att,0.0,Y,70.0,AB,AB,FAIL (ABSENT),FAIL (ABSENT),N/A,N/A,274.4,110,106,PASS
+STU005,Rahul Rao,CS-A,SUB101,Mathematics,"Tied Topper #1 (SUB101=98, Total=470)",98.0,N,96.09,A+,A+,PASS,PASS,1,1,470.0,1,1,PASS
+STU034,Myra Rao,CS-B,SUB101,Mathematics,"Tied Topper #1 (SUB101=98, Total=470)",98.0,N,96.06,A+,A+,PASS,PASS,1,1,470.0,1,1,PASS
+STU064,Aarohi Sinha,IT-A,SUB101,Mathematics,"Post-Tie #3/#2 (SUB101=96, Total=462)",96.0,N,96.09,A+,A+,PASS,PASS,3,2,462.0,3,2,PASS
+STU094,Diya Menon,IT-B,SUB102,Database Systems,Tied Topper #1 (SUB102=96),96.0,N,95.0,A+,A+,PASS,PASS,1,1,454.0,4,3,PASS
+STU006,Bhavna Tiwari,CS-A,SUB103,Python Programming,Fail Low Marks (42.0),42.0,N,80.0,F,F,FAIL (LOW MARKS),FAIL (LOW MARKS),101,80,383.4,40,37,PASS
+STU036,Divya Menon,CS-B,SUB104,Data Structures,Fail Low Marks (35.0),35.0,N,76.67,F,F,FAIL (LOW MARKS),FAIL (LOW MARKS),96,84,323.5,79,75,PASS
+STU095,Yash Sinha,IT-B,SUB105,Statistics,Fail Borderline Marks (49.5),49.5,N,81.67,F,F,FAIL (LOW MARKS),FAIL (LOW MARKS),97,77,321.2,80,76,PASS

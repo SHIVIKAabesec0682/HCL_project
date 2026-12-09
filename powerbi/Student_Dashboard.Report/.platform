@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "Report",
+    "displayName": "Student_Dashboard"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "2b2a8b82-b7c2-4356-8e54-788394ff2baa"
+  }
+}

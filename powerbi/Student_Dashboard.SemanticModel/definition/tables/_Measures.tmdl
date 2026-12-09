@@ -1,0 +1,214 @@
+table _Measures
+	lineageTag: 73473cc1-5fda-4007-8e32-66cb38d0d3ea
+
+	measure 'Total Students' = DISTINCTCOUNT ( fact_student_performance[student_id] )
+		formatString: #,0
+		lineageTag: a1000001-0001-4000-8000-000000000001
+
+	measure 'Total Evaluated' = COUNTROWS ( fact_student_performance )
+		formatString: #,0
+		lineageTag: a1000001-0001-4000-8000-000000000002
+
+	measure 'Passed Count' =
+			CALCULATE (
+			    COUNTROWS ( fact_student_performance ),
+			    fact_student_performance[final_grade] IN { "A+", "A", "B", "C", "D" }
+			)
+		formatString: #,0
+		lineageTag: a1000001-0001-4000-8000-000000000003
+
+	measure 'Pass Rate %' =
+			DIVIDE (
+			    [Passed Count],
+			    [Total Evaluated],
+			    0
+			)
+		formatString: 0.00%;-0.00%;0.00%
+		lineageTag: a1000001-0001-4000-8000-000000000004
+
+	measure 'Average Marks' = AVERAGE ( fact_student_performance[marks_obtained] )
+		formatString: 0.00
+		lineageTag: a1000001-0001-4000-8000-000000000005
+
+	measure 'Overall Marks %' =
+			DIVIDE (
+			    SUM ( fact_student_performance[marks_obtained] ),
+			    SUMX (
+			        fact_student_performance,
+			        RELATED ( dim_subject[max_marks] )
+			    ),
+			    0
+			)
+		formatString: 0.00%;-0.00%;0.00%
+		lineageTag: a1000001-0001-4000-8000-000000000006
+
+	measure 'Avg Marks (Present Only)' =
+			CALCULATE (
+			    AVERAGE ( fact_student_performance[marks_obtained] ),
+			    fact_student_performance[is_absent] = "N"
+			)
+		formatString: 0.00
+		lineageTag: a1000001-0001-4000-8000-000000000007
+
+	measure 'Average Attendance %' =
+			DIVIDE (
+			    AVERAGE ( fact_student_performance[attendance_pct] ),
+			    100,
+			    0
+			)
+		formatString: 0.00%;-0.00%;0.00%
+		lineageTag: a1000001-0001-4000-8000-000000000008
+
+	measure 'Low Attendance Count' =
+			CALCULATE (
+			    COUNTROWS ( fact_student_performance ),
+			    fact_student_performance[low_attendance_flag] = "Y"
+			)
+		formatString: #,0
+		lineageTag: a1000001-0001-4000-8000-000000000009
+
+	measure 'Detained Count' =
+			CALCULATE (
+			    COUNTROWS ( fact_student_performance ),
+			    fact_student_performance[final_grade] = "DET"
+			)
+		formatString: #,0
+		lineageTag: a1000001-0001-4000-8000-000000000010
+
+	measure 'Detention Rate %' =
+			DIVIDE (
+			    [Detained Count],
+			    [Total Evaluated],
+			    0
+			)
+		formatString: 0.00%;-0.00%;0.00%
+		lineageTag: a1000001-0001-4000-8000-000000000011
+
+	measure 'Pure Attendance Detainees' =
+			CALCULATE (
+			    COUNTROWS ( fact_student_performance ),
+			    fact_student_performance[is_absent] = "N",
+			    fact_student_performance[attendance_pct] < 75,
+			    fact_student_performance[marks_obtained] >= 50
+			)
+		formatString: #,0
+		lineageTag: a1000001-0001-4000-8000-000000000012
+
+	measure 'Absent Count' =
+			CALCULATE (
+			    COUNTROWS ( fact_student_performance ),
+			    fact_student_performance[is_absent] = "Y"
+			)
+		formatString: #,0
+		lineageTag: a1000001-0001-4000-8000-000000000013
+
+	measure 'Absenteeism Rate %' =
+			DIVIDE (
+			    [Absent Count],
+			    [Total Evaluated],
+			    0
+			)
+		formatString: 0.00%;-0.00%;0.00%
+		lineageTag: a1000001-0001-4000-8000-000000000014
+
+	measure 'Marks Anomaly Count' =
+			CALCULATE (
+			    COUNTROWS ( fact_student_performance ),
+			    fact_student_performance[marks_anomaly_flag] = "Y"
+			)
+		formatString: #,0
+		lineageTag: a1000001-0001-4000-8000-000000000015
+
+	measure 'Total Marks' = SUM ( fact_student_performance[marks_obtained] )
+		formatString: #,0.00
+		lineageTag: a1000001-0001-4000-8000-000000000016
+
+	measure 'Topper Rank' =
+			IF (
+			    HASONEVALUE ( dim_student[student_id] ),
+			    RANKX (
+			        ALLSELECTED ( dim_student ),
+			        [Total Marks],
+			        ,
+			        DESC,
+			        SKIP
+			    )
+			)
+		formatString: 0
+		lineageTag: a1000001-0001-4000-8000-000000000017
+
+	measure 'Topper Dense Rank' =
+			IF (
+			    HASONEVALUE ( dim_student[student_id] ),
+			    RANKX (
+			        ALLSELECTED ( dim_student ),
+			        [Total Marks],
+			        ,
+			        DESC,
+			        DENSE
+			    )
+			)
+		formatString: 0
+		lineageTag: a1000001-0001-4000-8000-000000000018
+
+	measure 'Attendance Bg Color' =
+			VAR att = AVERAGE ( fact_student_performance[attendance_pct] )
+			RETURN
+			IF (
+			    ISBLANK ( att ),
+			    BLANK (),
+			    SWITCH (
+			        TRUE (),
+			        att < 65, "#FEE2E2",
+			        att < 75, "#FEF3C7",
+			        BLANK ()
+			    )
+			)
+		lineageTag: a1000001-0001-4000-8000-000000000019
+		displayFolder: Conditional Formatting
+
+	measure 'Marks Font Color' =
+			VAR m = AVERAGE ( fact_student_performance[marks_obtained] )
+			RETURN
+			IF ( m < 50, "#B91C1C", "#0F172A" )
+		lineageTag: a1000001-0001-4000-8000-000000000020
+		displayFolder: Conditional Formatting
+
+	measure 'Flag Low Att Bg' =
+			IF (
+			    SELECTEDVALUE ( fact_student_performance[low_attendance_flag] ) = "Y",
+			    "#FEF3C7",
+			    BLANK ()
+			)
+		lineageTag: a1000001-0001-4000-8000-000000000021
+		displayFolder: Conditional Formatting
+
+	measure 'Flag Anomaly Bg' =
+			IF (
+			    SELECTEDVALUE ( fact_student_performance[marks_anomaly_flag] ) = "Y",
+			    "#EDE9FE",
+			    BLANK ()
+			)
+		lineageTag: a1000001-0001-4000-8000-000000000022
+		displayFolder: Conditional Formatting
+
+	column Column1
+		dataType: string
+		lineageTag: dd084868-4201-416d-9b29-2eec3f197a10
+		summarizeBy: none
+		sourceColumn: Column1
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	partition _Measures = m
+		mode: import
+		source =
+				let
+				    Source = Table.FromRows(Json.Document(Binary.Decompress(Binary.FromText("i44FAA==", BinaryEncoding.Base64), Compression.Deflate)), let _t = ((type nullable text) meta [Serialized.Text = true]) in type table [Column1 = _t]),
+				    #"Changed Type" = Table.TransformColumnTypes(Source,{{"Column1", type text}})
+				in
+				    #"Changed Type"
+
+	annotation PBI_ResultType = Table

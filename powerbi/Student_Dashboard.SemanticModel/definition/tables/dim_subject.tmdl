@@ -1,0 +1,59 @@
+table dim_subject
+	lineageTag: 5b649d71-a567-49e7-bec6-62a48047f83e
+
+	column subject_id
+		dataType: string
+		lineageTag: cea05897-61c9-45a2-9d5f-1079d2b60175
+		summarizeBy: none
+		sourceColumn: subject_id
+
+		annotation SummarizationSetBy = Automatic
+
+	column subject_name
+		dataType: string
+		lineageTag: f2fdf18c-79a6-4d19-9631-6994eb70f742
+		summarizeBy: none
+		sourceColumn: subject_name
+
+		annotation SummarizationSetBy = Automatic
+
+	column credits
+		dataType: int64
+		formatString: 0
+		lineageTag: f82cfff1-f398-494a-b495-20bdcca47ff7
+		summarizeBy: none
+		sourceColumn: credits
+
+		annotation SummarizationSetBy = Automatic
+
+	column max_marks
+		dataType: int64
+		formatString: 0
+		lineageTag: 610dd8aa-0834-44ea-93ec-dc5c9bb06162
+		summarizeBy: none
+		sourceColumn: max_marks
+
+		annotation SummarizationSetBy = Automatic
+
+	column faculty_name
+		dataType: string
+		lineageTag: 47618168-896d-417a-bcc9-51d06a687854
+		summarizeBy: none
+		sourceColumn: faculty_name
+
+		annotation SummarizationSetBy = Automatic
+
+	partition dim_subject = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents("C:\Users\shash\Downloads\HCLProject shivika\student-performance-attendance-dashboard\data\processed\dim_subject.csv"),[Delimiter=",", Columns=5, Encoding=1252, QuoteStyle=QuoteStyle.None]),
+				    #"Promoted Headers" = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    #"Changed Type" = Table.TransformColumnTypes(#"Promoted Headers",{{"subject_id", type text}, {"subject_name", type text}, {"credits", Int64.Type}, {"max_marks", Int64.Type}, {"faculty_name", type text}})
+				in
+				    #"Changed Type"
+
+	annotation PBI_NavigationStepName = Navigation
+
+	annotation PBI_ResultType = Table
+

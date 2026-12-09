@@ -1,0 +1,6 @@
+subject_id,subject_name,credits,max_marks,faculty_name
+SUB101,Mathematics,4,100,Dr. Ananya Verma
+SUB102,Database Systems,4,100,Prof. Rajesh Iyer
+SUB103,Python Programming,4,100,Dr. Meera Kulkarni
+SUB104,Data Structures,4,100,Prof. Vikram Nair
+SUB105,Statistics,3,100,Dr. Kavita Rao

@@ -1,0 +1,73 @@
+table dim_student
+	lineageTag: 2c63a696-d80d-40cf-8be0-00f37ae26b00
+
+	column student_id
+		dataType: string
+		lineageTag: fbd6b095-c41b-4c57-b9a9-29b02f011339
+		summarizeBy: none
+		sourceColumn: student_id
+
+		annotation SummarizationSetBy = Automatic
+
+	column student_name
+		dataType: string
+		lineageTag: 9f7c877f-b442-4b80-bc7c-2a9a6aff5f0e
+		summarizeBy: none
+		sourceColumn: student_name
+
+		annotation SummarizationSetBy = Automatic
+
+	column class_section
+		dataType: string
+		lineageTag: 3559d141-b8a9-4c76-99e9-43094f62ed89
+		summarizeBy: none
+		sourceColumn: class_section
+
+		annotation SummarizationSetBy = Automatic
+
+	column gender
+		dataType: string
+		lineageTag: f1ca9e81-abc3-4250-9d87-ead8b7e67f15
+		summarizeBy: none
+		sourceColumn: gender
+
+		annotation SummarizationSetBy = Automatic
+
+	column academic_year
+		dataType: string
+		lineageTag: fa5a38b4-ab8c-4707-b18c-b89aef41a65c
+		summarizeBy: none
+		sourceColumn: academic_year
+
+		annotation SummarizationSetBy = Automatic
+
+	column semester
+		dataType: string
+		lineageTag: 4e9bddd6-87c3-48d3-a71c-b708098268e5
+		summarizeBy: none
+		sourceColumn: semester
+
+		annotation SummarizationSetBy = Automatic
+
+	column enrollment_status
+		dataType: string
+		lineageTag: 1f1ebb44-146a-42cb-a6e8-c4476c46b62d
+		summarizeBy: none
+		sourceColumn: enrollment_status
+
+		annotation SummarizationSetBy = Automatic
+
+	partition dim_student = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents("C:\Users\shash\Downloads\HCLProject shivika\student-performance-attendance-dashboard\data\processed\dim_student.csv"),[Delimiter=",", Columns=7, Encoding=65001, QuoteStyle=QuoteStyle.None]),
+				    #"Promoted Headers" = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    #"Changed Type" = Table.TransformColumnTypes(#"Promoted Headers",{{"student_id", type text}, {"student_name", type text}, {"class_section", type text}, {"gender", type text}, {"academic_year", type text}, {"semester", type text}, {"enrollment_status", type text}})
+				in
+				    #"Changed Type"
+
+	annotation PBI_NavigationStepName = Navigation
+
+	annotation PBI_ResultType = Table
+

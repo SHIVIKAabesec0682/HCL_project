@@ -1,0 +1,28 @@
+table 'Calculation group'
+	lineageTag: b337aba3-141a-4b53-a529-89165692a203
+
+	calculationGroup
+
+		calculationItem 'Calculation item' = SELECTEDMEASURE()
+
+	column 'Calculation group column'
+		dataType: string
+		lineageTag: f983c949-973b-4f2c-9878-7f76f9d78181
+		summarizeBy: none
+		sourceColumn: Name
+		sortByColumn: Ordinal
+
+		annotation SummarizationSetBy = Automatic
+
+	column Ordinal
+		dataType: int64
+		formatString: 0
+		lineageTag: 47f298b1-a119-47a1-9c77-353b369d9983
+		summarizeBy: sum
+		sourceColumn: Ordinal
+
+		annotation SummarizationSetBy = Automatic
+
+	partition 'Calculation group' = calculationGroup
+		mode: import
+

@@ -1,0 +1,413 @@
+<html xmlns:o="urn:schemas-microsoft-com:office:office"
+ xmlns:w="urn:schemas-microsoft-com:office:word"
+ xmlns="http://www.w3.org/TR/REC-html40">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8"/>
+<meta name="ProgId" content="Word.Document"/>
+<meta name="Generator" content="Microsoft Word 15"/>
+<!--[if gte mso 9]>
+<xml><w:WordDocument><w:View>Print</w:View><w:Zoom>90</w:Zoom></w:WordDocument></xml>
+<![endif]-->
+<style>
+  @page {
+    mso-page-orientation: portrait;
+    margin: 2.2cm 2cm 2.2cm 2cm;
+  }
+  body {
+    font-family: Calibri, Arial, sans-serif;
+    font-size: 11pt;
+    color: #0F172A;
+    line-height: 1.55;
+    mso-line-height-rule: exactly;
+  }
+  h1 {
+    mso-style-name: "Heading 1";
+    color: #1E3A8A;
+    font-size: 17pt;
+    border-bottom: 2px solid #1E3A8A;
+    padding-bottom: 4pt;
+    margin-top: 16pt;
+    page-break-before: auto;
+  }
+  h2 {
+    mso-style-name: "Heading 2";
+    color: #1E4E8C;
+    font-size: 13.5pt;
+    border-bottom: 1px solid #93C5FD;
+    padding-bottom: 3pt;
+    margin-top: 13pt;
+  }
+  h3 {
+    mso-style-name: "Heading 3";
+    color: #1D4ED8;
+    font-size: 11.5pt;
+    margin-top: 10pt;
+  }
+  table { width: 100%; border-collapse: collapse; margin: 8pt 0; }
+  td, th { font-size: 10pt; border: 1px solid #CBD5E1; padding: 6px 8px; }
+  th { background: #1E3A8A; color: #FFFFFF; font-weight: bold; text-align: left; }
+  tr:nth-child(even) td { background: #F8FAFF; }
+  code {
+    font-family: "Courier New", monospace;
+    background: #F1F5F9;
+    padding: 1px 4px;
+    font-size: 9.5pt;
+  }
+  pre {
+    font-family: "Courier New", monospace;
+    font-size: 9pt;
+    background: #F8FAFC;
+    border: 1px solid #CBD5E1;
+    padding: 10px;
+    white-space: pre-wrap;
+  }
+  li { margin: 3pt 0; font-size: 11pt; }
+  .hr-blue { border: 1px solid #1E3A8A; margin: 14pt 0; }
+</style>
+</head>
+<body>
+
+<!-- Cover Page (Matching Template) -->
+<div style="text-align:center;margin-top:20pt;margin-bottom:24pt;">
+  <div style="font-size:26pt;font-weight:bold;color:#1E3A8A;margin-bottom:8pt;">
+    HCL Data Analytics Project
+  </div>
+  <div style="font-size:19pt;font-weight:bold;color:#1D4ED8;margin-bottom:22pt;">
+    Project: Student Performance and Attendance Dashboard
+  </div>
+
+  <div style="background:#EFF6FF;border:1px solid #93C5FD;padding:12px 18px;margin:0 auto 22pt auto;width:85%;text-align:center;">
+    <div style="font-size:11.5pt;font-weight:bold;color:#1E3A8A;margin-bottom:6pt;">
+      Official GitHub Repository:
+    </div>
+    <div>
+      <a href="https://github.com/SHIVIKAabesec0682/HCL_project.git" style="font-size:12pt;color:#2563EB;font-weight:bold;text-decoration:underline;">
+        https://github.com/SHIVIKAabesec0682/HCL_project.git
+      </a>
+    </div>
+  </div>
+
+  <table style="width:80%;margin:0 auto;border:1px solid #93C5FD;border-collapse:collapse;text-align:left;">
+    <tr>
+      <td style="padding:9px 14px;background:#EFF6FF;font-weight:bold;color:#1E3A8A;border:1px solid #93C5FD;width:36%;">Student Name</td>
+      <td style="padding:9px 14px;border:1px solid #93C5FD;background:#FFFFFF;">Shivika</td>
+    </tr>
+    <tr>
+      <td style="padding:9px 14px;background:#EFF6FF;font-weight:bold;color:#1E3A8A;border:1px solid #93C5FD;">GitHub Profile</td>
+      <td style="padding:9px 14px;border:1px solid #93C5FD;background:#FFFFFF;">SHIVIKAabesec0682</td>
+    </tr>
+    <tr>
+      <td style="padding:9px 14px;background:#EFF6FF;font-weight:bold;color:#1E3A8A;border:1px solid #93C5FD;">Project Domain</td>
+      <td style="padding:9px 14px;border:1px solid #93C5FD;background:#FFFFFF;">HR &amp; Education (Academic Operations &amp; Campus Analytics)</td>
+    </tr>
+    <tr>
+      <td style="padding:9px 14px;background:#EFF6FF;font-weight:bold;color:#1E3A8A;border:1px solid #93C5FD;">GitHub Repository</td>
+      <td style="padding:9px 14px;border:1px solid #93C5FD;background:#FFFFFF;"><a href="https://github.com/SHIVIKAabesec0682/HCL_project.git" style="color:#1D4ED8;text-decoration:underline;">https://github.com/SHIVIKAabesec0682/HCL_project.git</a></td>
+    </tr>
+  </table>
+</div>
+
+<div style="margin-top:22pt;">
+  <h1>STUDENT PERFORMANCE AND ATTENDANCE DASHBOARD</h1>
+  <h2>Complete Submission Document &ndash; All Phases P1 to P15</h2>
+  <p><strong>Course:</strong> HCL Data Analytics Project</p>
+  <p><strong>Domain:</strong> HR &amp; Education (Academic Operations, Campus Analytics &amp; Business Intelligence)</p>
+  <p><strong>Student Name:</strong> Shivika</p>
+  <p><strong>GitHub Repository:</strong> <a href="https://github.com/SHIVIKAabesec0682/HCL_project.git">https://github.com/SHIVIKAabesec0682/HCL_project.git</a></p>
+  <p><strong>Date:</strong> December 2026</p>
+  <p style="font-size:10pt;color:#64748B;font-style:italic;">Dataset: Synthetic Academic Operations Dataset (120 Students &times; 5 Subjects = 600 Evaluations) &mdash; Created for Academic Submission</p>
+</div>
+
+<br clear="all" style="mso-special-character:line-break;page-break-before:always"/>
+
+<!-- PHASE 1 -->
+<h1>PHASE 1 (P1): CHOOSE AND DEFINE THE PROJECT</h1>
+
+<h2>1.1 Project Title</h2>
+<p><strong>Student Performance and Attendance Dashboard</strong></p>
+
+<h2>1.2 Project Domain</h2>
+<p>HR &amp; Education (Academic Operations, Campus Analytics &amp; Business Intelligence)</p>
+
+<h2>1.3 Problem Statement</h2>
+<p>University academic operations and Campus HR/L&amp;D teams face three recurring reporting blind spots when exam marks and class attendance logs reside in separate operational spreadsheets:</p>
+<ol>
+  <li><strong>Fragmented Source Data:</strong> Raw marks exports (<code>student_marks_raw.csv</code>) and attendance logs (<code>student_attendance_raw.csv</code>) suffer from inconsistent ID casing, leading/trailing whitespace, duplicate records, mixed absent tokens (<code>'AB'</code>, <code>'Absent'</code>, <code>NULL</code>, blanks), and out-of-range score entry errors (<code>-5</code> and <code>108</code>).</li>
+  <li><strong>Unenforced Eligibility Compliance:</strong> Without deterministic rule precedence, students scoring <code>&gt;= 50</code> marks can appear as passing even when they violate institutional minimum attendance policy (<code>&lt; 75.00%</code>).</li>
+  <li><strong>Ambiguous Leaderboard Ties:</strong> Sorting without explicit <code>RANK()</code> vs. <code>DENSE_RANK()</code> handling breaks scholarship and topper recognition when multiple students tie for #1.</li>
+</ol>
+<p><strong>Objective:</strong> Build an end-to-end analytical pipeline&mdash;Python ETL cleaning &rarr; Oracle 21c XE Star Schema &amp; PL/SQL grading engine &rarr; Power BI Executive Dashboard&mdash;with 100% deterministic rule enforcement and zero-discrepancy verification.</p>
+
+<h2>1.4 Key Performance Indicators (KPIs) Defined</h2>
+<table>
+  <tr><th>KPI</th><th>Definition</th><th>Formula</th></tr>
+  <tr><td>Overall Pass Rate %</td><td>Share of evaluations passing absent, attendance, and mark gates</td><td>(Passed Count / Total Evaluated) &times; 100</td></tr>
+  <tr><td>Average Attendance %</td><td>Mean class attendance percentage across evaluations</td><td>ROUND((classes_attended / total_classes) &times; 100, 2)</td></tr>
+  <tr><td>Overall Marks %</td><td>Mean score normalized against subject maximum marks</td><td>SUM(marks_obtained) / SUM(max_marks)</td></tr>
+  <tr><td>Average Score (Present)</td><td>Mean marks excluding zeroed absent records (<code>n = 582</code>)</td><td>AVG(marks_obtained WHERE is_absent = 'N')</td></tr>
+  <tr><td>Detention Rate % (DET)</td><td>Share of records failed strictly due to <code>&lt; 75.00%</code> attendance</td><td>(Detained Count / Total Evaluated) &times; 100</td></tr>
+  <tr><td>Absenteeism Rate % (AB)</td><td>Share of records marked absent in exam</td><td>(Absent Count / Total Evaluated) &times; 100</td></tr>
+  <tr><td>Topper Rank / Dense Rank</td><td>Cohort &amp; subject ranking with explicit tie handling</td><td>RANK() / DENSE_RANK() OVER (ORDER BY score DESC)</td></tr>
+</table>
+
+<hr class="hr-blue"/>
+
+<!-- PHASE 2 -->
+<h1>PHASE 2 (P2): PROJECT SYNOPSIS</h1>
+
+<h2>2.1 Project Overview</h2>
+<p><strong>Title:</strong> Student Performance and Attendance Dashboard<br/>
+<strong>Domain:</strong> HR &amp; Education (Academic Operations &amp; Campus Analytics)<br/>
+<strong>Technology Stack:</strong> Python 3.15 (<code>pandas</code>, <code>numpy</code>), Oracle Database 21c Express Edition (SQL, PL/SQL Stored Procedures, Views), Power BI Desktop (PBIP/TMDL/PBIR, DAX, Power Query M), Mermaid ER Diagrams</p>
+
+<h2>2.2 Background and Motivation</h2>
+<p>Academic institutions and campus training cohorts must enforce strict attendance eligibility alongside exam evaluation. When marks and attendance live in disconnected sheets, high-scoring students with chronic absenteeism slip through as passing, while data-entry anomalies (like <code>-5</code> or <code>108</code>) distort class averages and break database constraints.</p>
+
+<h2>2.3 Project Objectives</h2>
+<ol>
+  <li><strong>Generate &amp; Standardize:</strong> Build reproducible raw datasets with realistic anomalies and clean them via Python ETL without silent record drops.</li>
+  <li><strong>Model Relationally:</strong> Implement a normalized Star Schema in Oracle 21c XE (<code>DIM_STUDENT</code>, <code>DIM_SUBJECT</code>, <code>FACT_STUDENT_PERFORMANCE</code>) with PK, FK, UNIQUE, and CHECK constraints.</li>
+  <li><strong>Automate Grading Precedence:</strong> Enforce <code>Absent ('AB') &rarr; Attendance &lt; 75% ('DET') &rarr; Grade Slabs ('A+'..'F')</code> inside PL/SQL <code>SP_COMPUTE_STUDENT_GRADES(75)</code>.</li>
+  <li><strong>Verify Edge Cases:</strong> Pass a mandatory 20-student verification gate covering borderline <code>74.80%</code> vs. <code>75.00%</code> attendance, absent precedence, low-mark failures, and tied toppers with 0 discrepancies.</li>
+  <li><strong>Visualize Interactively:</strong> Deliver a single-page 16:9 Power BI PBIP dashboard backed by 22 DAX measures in <code>_Measures</code>.</li>
+</ol>
+
+<h2>2.4 Project Scope</h2>
+<p><strong>In-Scope:</strong> 120 students across 4 sections (<code>CS-A</code>, <code>CS-B</code>, <code>IT-A</code>, <code>IT-B</code>) &times; 5 subjects = 600 evaluations (<code>2025-26 Sem-4</code>), Python ETL + verification scripts, Oracle 21c XE DDL/DML/PL-SQL/Views, Power BI PBIP model &amp; 15-visual report canvas.<br/>
+<strong>Out-of-Scope:</strong> Live university ERP REST APIs, multi-semester historical time-series ingestion.</p>
+
+<h2>2.5 Deliverables</h2>
+<ul>
+  <li>Cleaned Star-Schema CSVs (<code>dim_student.csv</code>, <code>dim_subject.csv</code>, <code>fact_student_performance.csv</code>)</li>
+  <li>20-student hand-checked audit CSV (<code>manual_verification_20_students.csv</code>)</li>
+  <li>4 Oracle SQL &amp; PL/SQL scripts (<code>01_ddl_schema.sql</code> through <code>04_analytical_queries_and_views.sql</code>)</li>
+  <li>Power BI Project (<code>Student_Dashboard.pbip</code> + <code>.SemanticModel</code> + <code>.Report</code>) &amp; build documentation</li>
+  <li>Complete HCL Submission Documents (<code>submission/</code>)</li>
+</ul>
+
+<hr class="hr-blue"/>
+
+<!-- PHASE 3 -->
+<h1>PHASE 3 (P3): SOFTWARE REQUIREMENTS SPECIFICATION (SRS)</h1>
+
+<h2>3.1 Purpose &amp; System Scope</h2>
+<p>This SRS defines the functional, non-functional, and data-integrity requirements for the Student Performance and Attendance Dashboard pipeline spanning Python ETL, Oracle 21c XE, and Power BI Desktop.</p>
+
+<h2>3.2 System Architecture</h2>
+<pre>[Raw Operational CSVs: data/raw/]
+  |-- student_marks_raw.csv       (606 rows: duplicates, whitespace, AB/NULL, -5 &amp; 108)
+  |-- student_attendance_raw.csv  (604 rows: duplicates, mixed case, &lt;75% edge cases)
+         |
+         v  [Python 3.15 ETL: python/01..03]
+[Processed Star Schema CSVs: data/processed/]
+  |-- dim_student.csv (120) + dim_subject.csv (5) + fact_student_performance.csv (600)
+  |-- manual_verification_20_students.csv (20/20 PASS, 0 Discrepancies)
+         |
+         +----------------------------------+
+         |                                  |
+         v                                  v
+[Oracle 21c XE (XEPDB1)]           [Power BI Desktop (PBIP)]
+  |-- 01_ddl_schema.sql              |-- Student_Dashboard.SemanticModel (TMDL + 22 DAX)
+  |-- 02_load_data.sql (725 rows)    |-- Student_Dashboard.Report (1920x1080, 15 Visuals)
+  |-- 03_plsql_grade_procedure.sql   |-- Risk Status &amp; Conditional Formatting
+  |-- 04_analytical_queries_and_views.sql (4 Views)</pre>
+
+<h2>3.3 Functional &amp; Non-Functional Requirements</h2>
+<table>
+  <tr><th>ID</th><th>Requirement</th><th>Implementation &amp; Acceptance Target</th></tr>
+  <tr><td>FR-01</td><td>Synthetic Data + Anomaly Injection</td><td><code>01_generate_raw_data.py</code> (seed=2026): 606 marks + 604 attendance rows</td></tr>
+  <tr><td>FR-02</td><td>Standardization &amp; Deduplication</td><td><code>02_clean_and_merge.py</code>: trim/uppercase IDs, Title Case names, composite-key dedup</td></tr>
+  <tr><td>FR-03</td><td>Grading Precedence &amp; Anomaly Clamping</td><td>AB precedes DET (&lt;75%) precedes Slabs (A+..F); clamp &lt;0 or &gt;100 with <code>marks_anomaly_flag</code></td></tr>
+  <tr><td>FR-04</td><td>Oracle Star Schema &amp; PL/SQL</td><td><code>SP_COMPUTE_STUDENT_GRADES(75)</code> updates all 600 rows and logs audit summary</td></tr>
+  <tr><td>FR-05</td><td>Analytical Views &amp; Tie Ranking</td><td>4 views computing <code>RANK()</code> vs. <code>DENSE_RANK()</code> and pure attendance detainees</td></tr>
+  <tr><td>FR-06</td><td>Power BI Dashboard &amp; DAX</td><td>PBIP Star Schema with 22 DAX measures and 15 schema-validated PBIR visuals</td></tr>
+  <tr><td>NFR-01</td><td>Rounding &amp; Cross-Platform Parity</td><td>Python <code>ROUND_HALF_UP</code> matches Oracle <code>ROUND(val, 2)</code> across 600/600 records</td></tr>
+</table>
+
+<hr class="hr-blue"/>
+
+<!-- PHASE 4 -->
+<h1>PHASE 4 (P4): DATASET DESCRIPTION</h1>
+
+<h2>4.1 Dataset Overview &amp; Record Counts</h2>
+<table>
+  <tr><th>Dataset File</th><th>Stage / Type</th><th>Row Count</th><th>Description</th></tr>
+  <tr><td><code>student_marks_raw.csv</code></td><td>Raw Marks Extract</td><td>606</td><td>600 base evaluations + 6 duplicates + 18 absent tokens + 2 invalid marks</td></tr>
+  <tr><td><code>student_attendance_raw.csv</code></td><td>Raw Attendance Log</td><td>604</td><td>600 base logs + 4 duplicates + 88 records &lt; 75.00% attendance</td></tr>
+  <tr><td><code>dim_student.csv</code></td><td>Clean Dimension</td><td>120</td><td>30 students &times; 4 sections (<code>CS-A</code>, <code>CS-B</code>, <code>IT-A</code>, <code>IT-B</code>)</td></tr>
+  <tr><td><code>dim_subject.csv</code></td><td>Clean Dimension</td><td>5</td><td><code>SUB101</code>&ndash;<code>SUB105</code> with credits, max_marks (100), and faculty_name</td></tr>
+  <tr><td><code>fact_student_performance.csv</code></td><td>Clean Fact Table</td><td>600</td><td>1:1 inner join on <code>(student_id, subject_id)</code> with grades &amp; flags</td></tr>
+</table>
+
+<h2>4.2 Subject Metadata Configuration</h2>
+<table>
+  <tr><th>subject_id</th><th>subject_name</th><th>credits</th><th>max_marks</th><th>faculty_name</th></tr>
+  <tr><td>SUB101</td><td>Mathematics</td><td>4</td><td>100</td><td>Dr. Ananya Verma</td></tr>
+  <tr><td>SUB102</td><td>Database Systems</td><td>4</td><td>100</td><td>Prof. Rajesh Iyer</td></tr>
+  <tr><td>SUB103</td><td>Python Programming</td><td>4</td><td>100</td><td>Dr. Meera Kulkarni</td></tr>
+  <tr><td>SUB104</td><td>Data Structures</td><td>4</td><td>100</td><td>Prof. Vikram Nair</td></tr>
+  <tr><td>SUB105</td><td>Statistics</td><td>3</td><td>100</td><td>Dr. Kavita Rao</td></tr>
+</table>
+
+<hr class="hr-blue"/>
+
+<!-- PHASE 5 -->
+<h1>PHASE 5 (P5): DATA DICTIONARY</h1>
+<table>
+  <tr><th>Table</th><th>Column</th><th>Oracle Type</th><th>Constraint / Business Rule</th></tr>
+  <tr><td>DIM_STUDENT</td><td>student_id</td><td>VARCHAR2(20)</td><td>PK (<code>STU001</code>&ndash;<code>STU120</code>)</td></tr>
+  <tr><td>DIM_STUDENT</td><td>student_name</td><td>VARCHAR2(100)</td><td>NOT NULL, standardized Title Case</td></tr>
+  <tr><td>DIM_STUDENT</td><td>class_section</td><td>VARCHAR2(20)</td><td><code>CS-A</code>, <code>CS-B</code>, <code>IT-A</code>, <code>IT-B</code></td></tr>
+  <tr><td>DIM_STUDENT</td><td>gender / academic_year / semester</td><td>CHAR(1) / VARCHAR2</td><td><code>CHECK (gender IN ('M','F','O'))</code>, <code>2025-26</code>, <code>Sem-4</code></td></tr>
+  <tr><td>DIM_SUBJECT</td><td>subject_id</td><td>VARCHAR2(20)</td><td>PK (<code>SUB101</code>&ndash;<code>SUB105</code>)</td></tr>
+  <tr><td>DIM_SUBJECT</td><td>subject_name / credits / max_marks / faculty_name</td><td>VARCHAR2 / NUMBER</td><td><code>credits &gt; 0</code>, <code>max_marks = 100</code></td></tr>
+  <tr><td>FACT_STUDENT_PERFORMANCE</td><td>performance_id</td><td>VARCHAR2(20)</td><td>PK (<code>PERF0001</code>&ndash;<code>PERF0600</code>)</td></tr>
+  <tr><td>FACT_STUDENT_PERFORMANCE</td><td>student_id / subject_id</td><td>VARCHAR2(20)</td><td>FKs to dimensions; <code>UNIQUE (student_id, subject_id)</code></td></tr>
+  <tr><td>FACT_STUDENT_PERFORMANCE</td><td>marks_obtained</td><td>NUMBER(5,2)</td><td><code>CHECK (BETWEEN 0 AND 100)</code>; 0 if absent</td></tr>
+  <tr><td>FACT_STUDENT_PERFORMANCE</td><td>is_absent / marks_anomaly_flag / low_attendance_flag</td><td>CHAR(1)</td><td><code>CHECK (IN ('Y','N'))</code></td></tr>
+  <tr><td>FACT_STUDENT_PERFORMANCE</td><td>total_classes / classes_attended / attendance_pct</td><td>NUMBER</td><td><code>classes_attended &lt;= total_classes</code>; <code>ROUND_HALF_UP</code> %</td></tr>
+  <tr><td>FACT_STUDENT_PERFORMANCE</td><td>final_grade / result_status</td><td>VARCHAR2</td><td>Populated by PL/SQL: <code>A+..D, F, DET, AB</code></td></tr>
+</table>
+
+<hr class="hr-blue"/>
+
+<!-- PHASE 6 -->
+<h1>PHASE 6 (P6): DATA CLEANING</h1>
+<p>Implemented in <code>python/02_clean_and_merge.py</code> using a strict zero-silent-drop policy:</p>
+<table>
+  <tr><th>#</th><th>Data Quality Issue</th><th>Remediation Rule Applied</th><th>Rows Affected</th></tr>
+  <tr><td>1</td><td>Messy casing &amp; whitespace in IDs/Names</td><td>Trim + uppercase keys; collapse spaces &amp; Title Case names</td><td>17 marks + 14 attendance</td></tr>
+  <tr><td>2</td><td>Duplicate records on <code>(student_id, subject_id)</code></td><td>Conflict-checked deduplication keeping first occurrence</td><td>6 marks + 4 attendance</td></tr>
+  <tr><td>3</td><td>Mixed absent tokens (<code>'AB'</code>, <code>'Absent'</code>, <code>NULL</code>, blank)</td><td>Flag <code>is_absent='Y'</code>, set <code>marks_obtained=0.00</code>, grade <code>'AB'</code></td><td>18 records</td></tr>
+  <tr><td>4</td><td>Out-of-range numeric marks (<code>-5</code>, <code>108</code>)</td><td>Flag <code>marks_anomaly_flag='Y'</code>, clamp to <code>[0, 100]</code></td><td>2 records (<code>STU019</code>, <code>STU077</code>)</td></tr>
+  <tr><td>5</td><td>Below-threshold attendance (<code>&lt; 75.00%</code>)</td><td>Flag <code>low_attendance_flag='Y'</code>; 86 detained (<code>DET</code>), 2 resolved to <code>AB</code></td><td>88 records</td></tr>
+</table>
+
+<hr class="hr-blue"/>
+
+<!-- PHASE 7 -->
+<h1>PHASE 7 (P7): DATA MODEL &ndash; STAR SCHEMA</h1>
+<ul>
+  <li><strong>Fact Table:</strong> <code>FACT_STUDENT_PERFORMANCE</code> (600 rows; 1 row per Student &times; Subject)</li>
+  <li><strong>Dimension Tables:</strong> <code>DIM_STUDENT</code> (120 rows) and <code>DIM_SUBJECT</code> (5 rows)</li>
+  <li><strong>Relationships:</strong> <code>DIM_STUDENT[student_id] (1) &rarr; FACT[student_id] (*)</code> and <code>DIM_SUBJECT[subject_id] (1) &rarr; FACT[subject_id] (*)</code>, Single cross-filter direction, Active.</li>
+  <li><strong>Database Integrity:</strong> Primary Keys, Foreign Keys, Composite <code>UNIQUE(student_id, subject_id)</code>, and 5 analytical indexes (<code>idx_dim_stu_section</code>, <code>idx_fact_perf_student</code>, <code>idx_fact_perf_subject</code>, <code>idx_fact_perf_grade_st</code>, <code>idx_fact_perf_low_att</code>).</li>
+</ul>
+
+<hr class="hr-blue"/>
+
+<!-- PHASE 8 -->
+<h1>PHASE 8 (P8): DATABASE LOADING, PL/SQL &amp; SQL QUERIES</h1>
+
+<h2>8.1 Oracle 21c Express Edition Execution Summary</h2>
+<p>Deployed to Oracle 21c XE PDB <code>XEPDB1</code> (<code>172.16.84.58:1521/xepdb1</code>, schema <code>STUDENT_PERF</code>):</p>
+<table>
+  <tr><th>Script</th><th>Purpose</th><th>Verified Execution Output</th></tr>
+  <tr><td><code>sql/01_ddl_schema.sql</code></td><td>Idempotent table/view drop &amp; Star Schema DDL</td><td>3 tables + 5 indexes created</td></tr>
+  <tr><td><code>sql/02_load_data.sql</code></td><td>Bulk INSERT load (grades intentionally NULL)</td><td>725 rows loaded (120 + 5 + 600)</td></tr>
+  <tr><td><code>sql/03_plsql_grade_procedure.sql</code></td><td>Compile &amp; run <code>SP_COMPUTE_STUDENT_GRADES(75)</code></td><td>600 evaluated: 482 PASS (80.33%), 86 DET, 18 AB, 14 F</td></tr>
+  <tr><td><code>sql/04_analytical_queries_and_views.sql</code></td><td>Create 4 analytical views &amp; run KPI queries</td><td>4 views created; 27 subject-topper rows, 82 pure detainees</td></tr>
+</table>
+
+<h2>8.2 Analytical Views Created</h2>
+<ul>
+  <li><code>VW_LOW_ATTENDANCE_STUDENTS</code>: Intervention alert list with <code>attendance_shortfall_pct</code>.</li>
+  <li><code>VW_SUBJECT_TOPPERS</code>: Eligible subject rankings comparing <code>RANK()</code> vs. <code>DENSE_RANK()</code>.</li>
+  <li><code>VW_OVERALL_CLASS_TOPPERS</code>: Cohort-wide &amp; section-level totals out of 500 with <code>all_subjects_passed_flag</code>.</li>
+  <li><code>VW_CLASS_SUBJECT_PASS_RATE</code>: Section &times; Subject breakdown of pass, detention, absent, and low-mark counts.</li>
+</ul>
+
+<hr class="hr-blue"/>
+
+<!-- PHASE 9 -->
+<h1>PHASE 9 (P9): ANALYSIS AND INSIGHTS</h1>
+<table>
+  <tr><th>Executive Metric</th><th>Observed Result</th><th>Analytical Finding</th></tr>
+  <tr><td>Overall Pass Rate %</td><td><strong>80.33%</strong> (482 / 600)</td><td><code>IT-A</code> leads at 85.33%; <code>CS-B</code> trails at 77.33%</td></tr>
+  <tr><td>Detention Rate % (<code>DET</code>)</td><td><strong>14.33%</strong> (86 / 600)</td><td><strong>82 of 86</strong> detainees (95.35%) scored &gt;= 50 marks (45 distinct students)</td></tr>
+  <tr><td>Attendance&ndash;Marks Correlation</td><td><strong>r = +0.3716</strong> (n = 582)</td><td>Eligible students (&gt;=75%) average 73.30 marks vs. 67.10 below 75% (+6.20)</td></tr>
+  <tr><td>Subject Bottleneck</td><td><strong>Data Structures (SUB104)</strong></td><td>Lowest pass rate (75.83%), lowest avg marks (68.21), 6 low-mark fails</td></tr>
+  <tr><td>Topper Tie Handling</td><td><strong>470 / 500</strong> (Rank=1, Dense=1)</td><td><code>STU005</code> (Rahul Rao) &amp; <code>STU034</code> (Myra Rao) tie #1; <code>STU064</code> (462) gets Rank 3 / Dense 2</td></tr>
+</table>
+
+<hr class="hr-blue"/>
+
+<!-- PHASE 10 -->
+<h1>PHASE 10 (P10): PYTHON VERIFICATION &amp; AUDIT GATE</h1>
+<p><code>python/03_verify_20_students.py</code> simulates the exact Oracle PL/SQL grading branches and SQL window ranking across 20 hand-checked edge cases (5 pass slabs <code>A+..D</code> including borderline <code>75.00%</code>, 4 low-attendance detentions including <code>74.80%</code>, 4 absent tokens, 4 tied toppers, and 3 low-mark failures including <code>49.5</code>). Result: <strong>20 / 20 PASS (0 Discrepancies)</strong> exported to <code>data/processed/manual_verification_20_students.csv</code>.</p>
+
+<hr class="hr-blue"/>
+
+<!-- PHASE 11 -->
+<h1>PHASE 11 (P11): REPRODUCIBLE PIPELINE AUTOMATION</h1>
+<p>The local <code>.venv</code> (CPython 3.15.2) executes the complete Python pipeline sequentially:</p>
+<pre>.\.venv\Scripts\python.exe python\01_generate_raw_data.py
+.\.venv\Scripts\python.exe python\02_clean_and_merge.py
+.\.venv\Scripts\python.exe python\03_verify_20_students.py</pre>
+<p>Oracle deployment runs via SQL*Plus / Oracle SQL Developer against <code>172.16.84.58:1521/xepdb1</code> (<code>STUDENT_PERF</code>).</p>
+
+<hr class="hr-blue"/>
+
+<!-- PHASE 12 -->
+<h1>PHASE 12 (P12): POWER BI DATA MODEL &amp; DAX MEASURES</h1>
+<p>Implemented in <code>powerbi/Student_Dashboard.SemanticModel/</code> (TMDL):</p>
+<ul>
+  <li><strong>Power Query Cleanup:</strong> <code>dim_student.tmdl</code> promotes CSV headers cleanly (<code>student_id..enrollment_status</code>) using UTF-8 (<code>Encoding=65001</code>), resolving unpromoted <code>Column1</code>&ndash;<code>Column7</code> headers.</li>
+  <li><strong>Calculated Column:</strong> <code>fact_student_performance[Risk Status]</code> segments records into <code>Marks Anomaly</code>, <code>Absent</code>, <code>Low Attendance (&lt;75%)</code>, <code>Low Marks (&lt;50)</code>, and <code>On Track (Pass)</code>.</li>
+  <li><strong>Core Measures in <code>_Measures.tmdl</code>:</strong> <code>Total Students</code> (120), <code>Total Evaluated</code> (600), <code>Passed Count</code> (482), <code>Pass Rate %</code> (80.33%), <code>Average Marks</code> (70.21), <code>Overall Marks %</code> (70.21%), <code>Average Attendance %</code> (84.12%), <code>Low Attendance Count</code> (88), <code>Marks Anomaly Count</code> (2), <code>Absent Count</code> (18), <code>Absenteeism Rate %</code> (3.00%), <code>Detention Rate %</code> (14.33%), <code>Pure Attendance Detainees</code> (82), <code>Topper Rank</code>, <code>Topper Dense Rank</code>, plus 4 dynamic conditional-formatting color measures.</li>
+</ul>
+
+<hr class="hr-blue"/>
+
+<!-- PHASE 13 -->
+<h1>PHASE 13 (P13): POWER BI REPORT DESIGN (PBIR 16:9 CANVAS)</h1>
+<p>Implemented directly in <code>powerbi/Student_Dashboard.Report/definition/pages/6760e391edecf8b39326/visuals/</code> (<code>1920 &times; 1080</code> canvas, 15 schema-validated PBIR visuals):</p>
+<ul>
+  <li><strong>Header &amp; Slicers:</strong> Title banner + 4 dropdown slicers (<code>exam_type</code>, <code>subject_name</code>, <code>faculty_name</code>, <code>exam_date</code>).</li>
+  <li><strong>5 KPI Cards:</strong> Average Marks % (<code>70.21%</code>), Average Attendance % (<code>84.12%</code>), Pass Rate % (<code>80.33%</code>), Total Absences (<code>18</code>), and Flagged Anomalies (<code>2</code>).</li>
+  <li><strong>Subject Performance (Combo Chart):</strong> <code>subject_name</code> vs. <code>Overall Marks %</code> (columns) &amp; <code>Average Attendance %</code> (line).</li>
+  <li><strong>Grade Distribution (Stacked Bar):</strong> <code>final_grade</code> breakdown (<code>A+..AB</code>) with semantic color encoding.</li>
+  <li><strong>Attendance vs. Marks Correlation (Scatter Chart):</strong> <code>attendance_pct</code> vs. <code>marks_obtained</code> grouped by <code>Risk Status</code>.</li>
+  <li><strong>Performance Trend Over Time (Line Chart):</strong> <code>exam_date</code> vs. <code>Overall Marks %</code> by <code>exam_type</code>.</li>
+  <li><strong>Detailed Student Risk Table (<code>tableEx</code>):</strong> Filtered to at-risk records, sorted by <code>attendance_pct</code> ascending, with conditional background/font formatting for <code>&lt;65%</code> red, <code>65&ndash;74.99%</code> amber, <code>&lt;50</code> marks red text, and anomalies purple.</li>
+</ul>
+
+<hr class="hr-blue"/>
+
+<!-- PHASE 14 -->
+<h1>PHASE 14 (P14): CROSS-PLATFORM RECONCILIATION</h1>
+<table>
+  <tr><th>Metric</th><th>Python ETL</th><th>Oracle PL/SQL &amp; Views</th><th>Power BI DAX</th><th>Parity</th></tr>
+  <tr><td>Total Evaluated</td><td>600</td><td>600</td><td>600</td><td>100% Match</td></tr>
+  <tr><td>Passed / Pass Rate %</td><td>482 (80.33%)</td><td>482 (80.33%)</td><td>482 (80.33%)</td><td>100% Match</td></tr>
+  <tr><td>Detained (<code>DET</code>)</td><td>86 (14.33%)</td><td>86</td><td>86 (14.33%)</td><td>100% Match</td></tr>
+  <tr><td>Pure Attendance Detainees</td><td>82</td><td>82</td><td>82</td><td>100% Match</td></tr>
+  <tr><td>Absent (<code>AB</code>) / Low Marks (<code>F</code>)</td><td>18 / 14</td><td>18 / 14</td><td>18 / 14</td><td>100% Match</td></tr>
+</table>
+
+<hr class="hr-blue"/>
+
+<!-- PHASE 15 -->
+<h1>PHASE 15 (P15): AUTOMATED TESTING &amp; VALIDATION</h1>
+<table>
+  <tr><th>Gate ID</th><th>Validation Scope</th><th>Evidence</th><th>Status</th></tr>
+  <tr><td>VG-01</td><td>Python 20-Student Edge-Case Gate</td><td><code>03_verify_20_students.py</code> (20/20 cases)</td><td>PASS (0 Discrepancies)</td></tr>
+  <tr><td>VG-02</td><td>Oracle Relational &amp; Check Constraints</td><td><code>01_ddl_schema.sql</code> + 725 INSERTs</td><td>PASS (0 Errors)</td></tr>
+  <tr><td>VG-03</td><td>PL/SQL Grading Precedence Audit</td><td><code>SP_COMPUTE_STUDENT_GRADES(75)</code></td><td>PASS (600/600 Evaluated)</td></tr>
+  <tr><td>VG-04</td><td>PBIR Visual Container Schema Check</td><td>Validated all 15 <code>visual.json</code> vs <code>2.7.0</code> schema</td><td>PASS (0 Schema Errors)</td></tr>
+</table>
+
+<hr class="hr-blue"/>
+
+<!-- EXECUTIVE RECOMMENDATIONS -->
+<h1>EXECUTIVE INSIGHTS AND RECOMMENDATIONS</h1>
+<ol>
+  <li><strong>Mid-Semester Attendance Early Warning (78% Trigger):</strong> Alerting the 45 students responsible for the 82 pure attendance detentions before they breach 75% can recover up to <strong>+13.67 percentage points</strong> in cohort pass rate.</li>
+  <li><strong>Targeted Lab Support in Data Structures (<code>SUB104</code>):</strong> Address the #1 academic bottleneck (75.83% pass rate, 6 low-mark failures) via targeted problem-solving labs and peer mentoring.</li>
+  <li><strong>Section-Level Attendance Coaching in <code>CS-B</code> and <code>IT-B</code>:</strong> Focus counselor check-ins on <code>CS-B</code> (77.33% pass rate, 26 detentions) and <code>IT-B</code> (78.00% pass rate, 26 detentions).</li>
+  <li><strong>Automated Input Validation at Grade-Entry Source:</strong> Block negative (&lt;0) and &gt;100 score entries upstream to eliminate manual anomalies like <code>STU019 (-5)</code> and <code>STU077 (108)</code>.</li>
+  <li><strong>Dual-Rank Scholarship Reporting:</strong> Retain both <code>RANK()</code> and <code>DENSE_RANK()</code> in merit lists so tied toppers receive fair recognition without displacing subsequent rank tiers.</li>
+</ol>
+
+</body>
+</html>

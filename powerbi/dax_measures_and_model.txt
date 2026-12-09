@@ -1,0 +1,267 @@
+================================================================================
+POWER BI STAR-SCHEMA DATA MODEL & DAX MEASURES
+Project : Student Performance and Attendance Dashboard (HR & Education)
+================================================================================
+
+--------------------------------------------------------------------------------
+1. TABLES & RELATIONSHIPS (Model View)
+--------------------------------------------------------------------------------
+Import the 3 processed CSVs from data/processed/ (or connect to Oracle views):
+  1. dim_student                (120 rows)
+  2. dim_subject                (5 rows)
+  3. fact_student_performance   (600 rows)
+
+Relationships (Manage Relationships):
+  - Relationship 1:
+      From Table / Column : fact_student_performance[student_id]
+      To Table / Column   : dim_student[student_id]
+      Cardinality         : Many-to-One (*:1)
+      Cross-filter        : Single (dim_student filters fact_student_performance)
+      Active              : Yes
+
+  - Relationship 2:
+      From Table / Column : fact_student_performance[subject_id]
+      To Table / Column   : dim_subject[subject_id]
+      Cardinality         : Many-to-One (*:1)
+      Cross-filter        : Single (dim_subject filters fact_student_performance)
+      Active              : Yes
+
+Recommended Drill-Down Hierarchy (Create on Model / Visual):
+  - Name: Academic Drill Hierarchy
+  - Note: Since Class Section is in dim_student and Subject Name is in dim_subject,
+    create a Matrix visual with Rows in this exact order to enable multi-level
+    drill-down across dimensions:
+      Level 1: dim_student[class_section]
+      Level 2: dim_subject[subject_name]
+      Level 3: dim_student[student_name]
+
+--------------------------------------------------------------------------------
+1B. POWER QUERY M FIX FOR dim_student (Unpromoted Column1-Column7 Headers)
+--------------------------------------------------------------------------------
+If dim_student loads as Column1-Column7, open Transform Data -> dim_student
+-> Home -> Use First Row as Headers (or paste in Advanced Editor):
+
+let
+    Source = Csv.Document(
+        File.Contents("C:\Users\shash\Downloads\HCLProject shivika\student-performance-attendance-dashboard\data\processed\dim_student.csv"),
+        [Delimiter = ",", Columns = 7, Encoding = 65001, QuoteStyle = QuoteStyle.None]
+    ),
+    #"Promoted Headers" = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+    #"Changed Type" = Table.TransformColumnTypes(
+        #"Promoted Headers",
+        {
+            {"student_id", type text},
+            {"student_name", type text},
+            {"class_section", type text},
+            {"gender", type text},
+            {"academic_year", type text},
+            {"semester", type text},
+            {"enrollment_status", type text}
+        }
+    )
+in
+    #"Changed Type"
+
+--------------------------------------------------------------------------------
+2. CORE DAX MEASURES (Create in a dedicated "_Measures" table or Fact table)
+--------------------------------------------------------------------------------
+
+Total Students =
+DISTINCTCOUNT ( fact_student_performance[student_id] )
+
+Total Evaluated =
+COUNTROWS ( fact_student_performance )
+
+Passed Count =
+CALCULATE (
+    COUNTROWS ( fact_student_performance ),
+    fact_student_performance[final_grade] IN { "A+", "A", "B", "C", "D" }
+)
+
+Pass Rate % =
+DIVIDE (
+    [Passed Count],
+    [Total Evaluated],
+    0
+)
+
+Detained Count =
+CALCULATE (
+    COUNTROWS ( fact_student_performance ),
+    fact_student_performance[final_grade] = "DET"
+)
+
+Detention Rate % =
+DIVIDE (
+    [Detained Count],
+    [Total Evaluated],
+    0
+)
+
+Absent Count =
+CALCULATE (
+    COUNTROWS ( fact_student_performance ),
+    fact_student_performance[is_absent] = "Y"
+)
+
+Absenteeism Rate % =
+DIVIDE (
+    [Absent Count],
+    [Total Evaluated],
+    0
+)
+
+Low Attendance Count =
+CALCULATE (
+    COUNTROWS ( fact_student_performance ),
+    fact_student_performance[low_attendance_flag] = "Y"
+)
+
+Marks Anomaly Count =
+CALCULATE (
+    COUNTROWS ( fact_student_performance ),
+    fact_student_performance[marks_anomaly_flag] = "Y"
+)
+
+Pure Attendance Detainees =
+CALCULATE (
+    COUNTROWS ( fact_student_performance ),
+    fact_student_performance[is_absent] = "N",
+    fact_student_performance[attendance_pct] < 75,
+    fact_student_performance[marks_obtained] >= 50
+)
+
+Avg Marks =
+AVERAGE ( fact_student_performance[marks_obtained] )
+
+Overall Marks % =
+DIVIDE (
+    SUM ( fact_student_performance[marks_obtained] ),
+    SUMX (
+        fact_student_performance,
+        RELATED ( dim_subject[max_marks] )
+    ),
+    0
+)
+
+Avg Marks (Present Only) =
+CALCULATE (
+    AVERAGE ( fact_student_performance[marks_obtained] ),
+    fact_student_performance[is_absent] = "N"
+)
+
+Avg Attendance % =
+DIVIDE (
+    AVERAGE ( fact_student_performance[attendance_pct] ),
+    100,
+    0
+)
+
+Total Marks =
+SUM ( fact_student_performance[marks_obtained] )
+
+Topper Rank =
+IF (
+    HASONEVALUE ( dim_student[student_id] ),
+    RANKX (
+        ALLSELECTED ( dim_student ),
+        [Total Marks],
+        ,
+        DESC,
+        SKIP
+    )
+)
+
+Topper Dense Rank =
+IF (
+    HASONEVALUE ( dim_student[student_id] ),
+    RANKX (
+        ALLSELECTED ( dim_student ),
+        [Total Marks],
+        ,
+        DESC,
+        DENSE
+    )
+)
+
+Subject Topper Rank =
+VAR IsEligible =
+    CALCULATE (
+        COUNTROWS ( fact_student_performance ),
+        fact_student_performance[is_absent] = "N",
+        fact_student_performance[low_attendance_flag] = "N"
+    ) > 0
+RETURN
+IF (
+    HASONEVALUE ( dim_student[student_id] ) && HASONEVALUE ( dim_subject[subject_id] ) && IsEligible,
+    RANKX (
+        FILTER (
+            ALLSELECTED ( dim_student ),
+            CALCULATE (
+                COUNTROWS ( fact_student_performance ),
+                fact_student_performance[is_absent] = "N",
+                fact_student_performance[low_attendance_flag] = "N"
+            ) > 0
+        ),
+        CALCULATE ( SUM ( fact_student_performance[marks_obtained] ) ),
+        ,
+        DESC,
+        SKIP
+    )
+)
+
+Subject Topper Dense Rank =
+VAR IsEligible =
+    CALCULATE (
+        COUNTROWS ( fact_student_performance ),
+        fact_student_performance[is_absent] = "N",
+        fact_student_performance[low_attendance_flag] = "N"
+    ) > 0
+RETURN
+IF (
+    HASONEVALUE ( dim_student[student_id] ) && HASONEVALUE ( dim_subject[subject_id] ) && IsEligible,
+    RANKX (
+        FILTER (
+            ALLSELECTED ( dim_student ),
+            CALCULATE (
+                COUNTROWS ( fact_student_performance ),
+                fact_student_performance[is_absent] = "N",
+                fact_student_performance[low_attendance_flag] = "N"
+            ) > 0
+        ),
+        CALCULATE ( SUM ( fact_student_performance[marks_obtained] ) ),
+        ,
+        DESC,
+        DENSE
+    )
+)
+
+--------------------------------------------------------------------------------
+3. OPTIONAL CALCULATED COLUMN (on fact_student_performance for Scatter Legend)
+--------------------------------------------------------------------------------
+Risk Status =
+SWITCH (
+    TRUE (),
+    fact_student_performance[marks_anomaly_flag] = "Y", "Marks Anomaly",
+    fact_student_performance[is_absent] = "Y", "Absent",
+    fact_student_performance[low_attendance_flag] = "Y", "Low Attendance (<75%)",
+    fact_student_performance[final_grade] = "F", "Low Marks (<50)",
+    "On Track (Pass)"
+)
+
+--------------------------------------------------------------------------------
+4. MEASURE FORMATTING SETTINGS
+--------------------------------------------------------------------------------
+- Total Students            : Whole Number (expected overall: 120)
+- Pass Rate %               : Percentage, 2 decimal places (expected overall: 80.33%)
+- Overall Marks %           : Percentage, 2 decimal places (expected overall: 70.21%)
+- Detention Rate %          : Percentage, 2 decimal places (expected overall: 14.33%)
+- Avg Attendance %          : Percentage, 2 decimal places (expected overall: 84.12%)
+- Absenteeism Rate %        : Percentage, 2 decimal places (expected overall: 3.00%)
+- Avg Marks                 : Decimal Number, 2 decimal places (expected overall: 70.21)
+- Avg Marks (Present Only)  : Decimal Number, 2 decimal places (expected overall: 72.38)
+- Low Attendance Count      : Whole Number (expected overall: 88)
+- Marks Anomaly Count       : Whole Number (expected overall: 2)
+- Pure Attendance Detainees : Whole Number (expected overall: 82)
+- Topper Rank / Dense Rank  : Whole Number
+================================================================================

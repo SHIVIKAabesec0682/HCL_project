@@ -1,0 +1,26 @@
+model Model
+	culture: en-IN
+	defaultPowerBIDataSourceVersion: powerBI_V3
+	discourageImplicitMeasures
+	sourceQueryCulture: en-IN
+	valueFilterBehavior: independent
+	dataAccessOptions
+		legacyRedirects
+		returnErrorValuesAsNull
+
+annotation __PBI_TimeIntelligenceEnabled = 1
+
+annotation PBI_QueryOrder = ["dim_student","dim_subject","fact_student_performance","_Measures"]
+
+annotation PBI_ProTooling = ["CalcGroup","DevMode"]
+
+ref table dim_student
+ref table dim_subject
+ref table fact_student_performance
+ref table DateTableTemplate_19ad30cc-98eb-436f-89c7-438d52f1fe74
+ref table LocalDateTable_106e32e5-299b-4e63-8af9-a1188f243029
+ref table _Measures
+ref table 'Calculation group'
+
+ref cultureInfo en-IN
+

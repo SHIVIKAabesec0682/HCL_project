@@ -1,0 +1,158 @@
+table fact_student_performance
+	lineageTag: 2b8b9783-8268-4c3b-98f1-967c6e1cd367
+
+	column performance_id
+		dataType: string
+		lineageTag: 5752ec7b-b6c1-42f3-9758-68e0dc339e77
+		summarizeBy: none
+		sourceColumn: performance_id
+
+		annotation SummarizationSetBy = Automatic
+
+	column student_id
+		dataType: string
+		lineageTag: 9a3bdace-6449-441c-a49c-95cdf8630862
+		summarizeBy: none
+		sourceColumn: student_id
+
+		annotation SummarizationSetBy = Automatic
+
+	column subject_id
+		dataType: string
+		lineageTag: 1005b517-9df8-46cb-a81e-34f4b4c681be
+		summarizeBy: none
+		sourceColumn: subject_id
+
+		annotation SummarizationSetBy = Automatic
+
+	column exam_type
+		dataType: string
+		lineageTag: 6998e464-0a06-477a-82d8-10bdcabe17f3
+		summarizeBy: none
+		sourceColumn: exam_type
+
+		annotation SummarizationSetBy = Automatic
+
+	column exam_date
+		dataType: dateTime
+		formatString: Long Date
+		lineageTag: f09b592a-85f5-42bb-9430-f6be4b703b16
+		summarizeBy: none
+		sourceColumn: exam_date
+
+		variation Variation
+			isDefault
+			relationship: 5b62bbbd-1c53-46b2-b561-97dc4ab1c28a
+			defaultHierarchy: LocalDateTable_106e32e5-299b-4e63-8af9-a1188f243029.'Date Hierarchy'
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column marks_obtained
+		dataType: double
+		lineageTag: 59ca13c6-34e9-42e3-b5f7-d39fbb35e4d3
+		summarizeBy: sum
+		sourceColumn: marks_obtained
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column is_absent
+		dataType: string
+		lineageTag: b8486fea-5b76-49fe-a9cc-cb6eb2bc5605
+		summarizeBy: none
+		sourceColumn: is_absent
+
+		annotation SummarizationSetBy = Automatic
+
+	column marks_anomaly_flag
+		dataType: string
+		lineageTag: f0b8b4c9-78b3-4d35-8066-7f7d124b6f1e
+		summarizeBy: none
+		sourceColumn: marks_anomaly_flag
+
+		annotation SummarizationSetBy = Automatic
+
+	column total_classes
+		dataType: int64
+		formatString: 0
+		lineageTag: fe39c856-125b-4c99-a2b2-813d4d26aa03
+		summarizeBy: sum
+		sourceColumn: total_classes
+
+		annotation SummarizationSetBy = Automatic
+
+	column classes_attended
+		dataType: int64
+		formatString: 0
+		lineageTag: 0ab23558-76f7-4a27-ba88-df6d03816e12
+		summarizeBy: sum
+		sourceColumn: classes_attended
+
+		annotation SummarizationSetBy = Automatic
+
+	column attendance_pct
+		dataType: double
+		lineageTag: badab2de-3584-4cbf-9557-3c97aa47cfbf
+		summarizeBy: sum
+		sourceColumn: attendance_pct
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column low_attendance_flag
+		dataType: string
+		lineageTag: df916310-5f0d-4eda-9920-4f4b477d2d23
+		summarizeBy: none
+		sourceColumn: low_attendance_flag
+
+		annotation SummarizationSetBy = Automatic
+
+	column final_grade
+		dataType: string
+		lineageTag: c53ff088-c770-44b9-a121-f32246197763
+		summarizeBy: none
+		sourceColumn: final_grade
+
+		annotation SummarizationSetBy = Automatic
+
+	column result_status
+		dataType: string
+		lineageTag: f0b5ecd1-f72b-4999-9e48-83bb5589ca16
+		summarizeBy: none
+		sourceColumn: result_status
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Risk Status' =
+			SWITCH (
+			    TRUE (),
+			    fact_student_performance[marks_anomaly_flag] = "Y", "Marks Anomaly",
+			    fact_student_performance[is_absent] = "Y", "Absent",
+			    fact_student_performance[low_attendance_flag] = "Y", "Low Attendance (<75%)",
+			    fact_student_performance[final_grade] = "F", "Low Marks (<50)",
+			    "On Track (Pass)"
+			)
+		dataType: string
+		lineageTag: 8a1b2c3d-4e5f-4a6b-9c8d-1e2f3a4b5c6d
+		summarizeBy: none
+
+		annotation SummarizationSetBy = Automatic
+
+	partition fact_student_performance = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents("C:\Users\shash\Downloads\HCLProject shivika\student-performance-attendance-dashboard\data\processed\fact_student_performance.csv"),[Delimiter=",", Columns=14, Encoding=1252, QuoteStyle=QuoteStyle.None]),
+				    #"Promoted Headers" = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    #"Changed Type" = Table.TransformColumnTypes(#"Promoted Headers",{{"performance_id", type text}, {"student_id", type text}, {"subject_id", type text}, {"exam_type", type text}, {"exam_date", type date}, {"marks_obtained", type number}, {"is_absent", type text}, {"marks_anomaly_flag", type text}, {"total_classes", Int64.Type}, {"classes_attended", Int64.Type}, {"attendance_pct", type number}, {"low_attendance_flag", type text}, {"final_grade", type text}, {"result_status", type text}})
+				in
+				    #"Changed Type"
+
+	annotation PBI_NavigationStepName = Navigation
+
+	annotation PBI_ResultType = Table
+

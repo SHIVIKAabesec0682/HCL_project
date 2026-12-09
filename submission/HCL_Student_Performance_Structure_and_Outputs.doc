@@ -1,0 +1,247 @@
+<html xmlns:o="urn:schemas-microsoft-com:office:office"
+ xmlns:w="urn:schemas-microsoft-com:office:word"
+ xmlns="http://www.w3.org/TR/REC-html40">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8"/>
+<meta name="ProgId" content="Word.Document"/>
+<meta name="Generator" content="Microsoft Word 15"/>
+<!--[if gte mso 9]>
+<xml><w:WordDocument><w:View>Print</w:View><w:Zoom>90</w:Zoom></w:WordDocument></xml>
+<![endif]-->
+<style>
+  @page {
+    mso-page-orientation: portrait;
+    margin: 2cm 1.8cm 2cm 1.8cm;
+  }
+  body {
+    font-family: Calibri, Arial, sans-serif;
+    font-size: 11pt;
+    color: #0F172A;
+    line-height: 1.5;
+    mso-line-height-rule: exactly;
+  }
+  h1 {
+    color: #1E3A8A;
+    font-size: 17pt;
+    border-bottom: 2px solid #1E3A8A;
+    padding-bottom: 4pt;
+    margin-top: 14pt;
+  }
+  h2 {
+    color: #1D4ED8;
+    font-size: 13pt;
+    border-bottom: 1px solid #93C5FD;
+    padding-bottom: 3pt;
+    margin-top: 12pt;
+  }
+  table { width: 100%; border-collapse: collapse; margin: 8pt 0; }
+  th, td { border: 1px solid #CBD5E1; padding: 6px 8px; font-size: 9.5pt; }
+  th { background-color: #1E3A8A; color: #FFFFFF; font-weight: bold; text-align: left; }
+  tr:nth-child(even) td { background-color: #F8FAFF; }
+  pre {
+    font-family: "Courier New", monospace;
+    font-size: 7.5pt;
+    line-height: 1.25;
+    background: #F8FAFC;
+    border: 1px solid #CBD5E1;
+    padding: 8px;
+    white-space: pre-wrap;
+  }
+  .figure-box {
+    background: #FFFFFF;
+    border: 1px solid #CBD5E1;
+    padding: 10px;
+    margin: 10pt 0;
+    text-align: center;
+  }
+  .caption {
+    font-size: 9.5pt;
+    color: #475569;
+    font-style: italic;
+    margin-top: 6pt;
+    margin-bottom: 12pt;
+    text-align: center;
+  }
+</style>
+</head>
+<body>
+
+<!-- Cover Page (Matching Template) -->
+<div style="text-align:center;margin-top:20pt;margin-bottom:24pt;">
+  <div style="font-size:26pt;font-weight:bold;color:#1E3A8A;margin-bottom:8pt;">
+    HCL Data Analytics Project
+  </div>
+  <div style="font-size:18pt;font-weight:bold;color:#1D4ED8;margin-bottom:20pt;">
+    Project File Structure &amp; Output Screenshots
+  </div>
+
+  <div style="background:#EFF6FF;border:1px solid #93C5FD;padding:12px 18px;margin:0 auto 20pt auto;width:85%;text-align:center;">
+    <div style="font-size:11.5pt;font-weight:bold;color:#1E3A8A;margin-bottom:6pt;">
+      Official GitHub Repository:
+    </div>
+    <div>
+      <a href="https://github.com/SHIVIKAabesec0682/HCL_project.git" style="font-size:12pt;color:#2563EB;font-weight:bold;text-decoration:underline;">
+        https://github.com/SHIVIKAabesec0682/HCL_project.git
+      </a>
+    </div>
+  </div>
+
+  <table style="width:82%;margin:0 auto;border:1px solid #93C5FD;border-collapse:collapse;text-align:left;">
+    <tr>
+      <td style="padding:9px 14px;background:#EFF6FF;font-weight:bold;color:#1E3A8A;border:1px solid #93C5FD;width:36%;">Project Title</td>
+      <td style="padding:9px 14px;border:1px solid #93C5FD;background:#FFFFFF;">Student Performance and Attendance Dashboard</td>
+    </tr>
+    <tr>
+      <td style="padding:9px 14px;background:#EFF6FF;font-weight:bold;color:#1E3A8A;border:1px solid #93C5FD;">Student Name</td>
+      <td style="padding:9px 14px;border:1px solid #93C5FD;background:#FFFFFF;">Shivika</td>
+    </tr>
+    <tr>
+      <td style="padding:9px 14px;background:#EFF6FF;font-weight:bold;color:#1E3A8A;border:1px solid #93C5FD;">GitHub Profile</td>
+      <td style="padding:9px 14px;border:1px solid #93C5FD;background:#FFFFFF;">SHIVIKAabesec0682</td>
+    </tr>
+    <tr>
+      <td style="padding:9px 14px;background:#EFF6FF;font-weight:bold;color:#1E3A8A;border:1px solid #93C5FD;">Project Domain</td>
+      <td style="padding:9px 14px;border:1px solid #93C5FD;background:#FFFFFF;">HR &amp; Education (Academic Operations &amp; Campus Analytics)</td>
+    </tr>
+    <tr>
+      <td style="padding:9px 14px;background:#EFF6FF;font-weight:bold;color:#1E3A8A;border:1px solid #93C5FD;">GitHub Repository</td>
+      <td style="padding:9px 14px;border:1px solid #93C5FD;background:#FFFFFF;"><a href="https://github.com/SHIVIKAabesec0682/HCL_project.git" style="color:#1D4ED8;text-decoration:underline;">https://github.com/SHIVIKAabesec0682/HCL_project.git</a></td>
+    </tr>
+    <tr>
+      <td style="padding:9px 14px;background:#EFF6FF;font-weight:bold;color:#1E3A8A;border:1px solid #93C5FD;">Document Contents</td>
+      <td style="padding:9px 14px;border:1px solid #93C5FD;background:#FFFFFF;">Complete Directory Tree, File Inventory, Star Schema ER Diagram, Terminal &amp; Oracle SQL Screenshots, Analytical Charts &amp; Power BI Dashboard Output</td>
+    </tr>
+  </table>
+</div>
+
+<br clear="all" style="mso-special-character:line-break;page-break-before:always"/>
+
+<!-- Section 1: File & Project Structure -->
+<h1>1. Complete File &amp; Project Structure</h1>
+<p>The repository follows a modular analytics engineering structure separating raw inputs, processed Star-Schema exports, Python ETL scripts, Oracle SQL/PL-SQL scripts, Power BI PBIP artifacts, and audit reports.</p>
+
+<h2>1.1 Directory Tree</h2>
+<pre>student-performance-attendance-dashboard/
+|-- .gitignore
+|-- README.md
+|-- requirements.txt
+|-- data/
+|   |-- raw/
+|   |   |-- student_marks_raw.csv                  (606 rows: duplicates, whitespace, AB/NULL, -5 &amp; 108)
+|   |   |-- student_attendance_raw.csv             (604 rows: duplicates, mixed case, &lt;75% edge cases)
+|   |-- processed/
+|       |-- dim_student.csv                        (120 rows: STU001-STU120 across CS-A, CS-B, IT-A, IT-B)
+|       |-- dim_subject.csv                        (5 rows: SUB101-SUB105 with credits, max_marks, faculty)
+|       |-- fact_student_performance.csv           (600 rows: cleaned marks, attendance_pct, grades, flags)
+|       |-- manual_verification_20_students.csv    (20 edge-case audit gate, 0 discrepancies)
+|-- diagrams/
+|   |-- star_schema.mmd                            (Mermaid ER diagram source)
+|   |-- star_schema_ascii_and_spec.md              (ASCII diagram + complete Oracle data dictionary)
+|-- python/
+|   |-- config.py                                  (Shared paths, sections, subjects, 75% threshold)
+|   |-- 01_generate_raw_data.py                    (Reproducible synthetic dataset + anomaly injection)
+|   |-- 02_clean_and_merge.py                      (Key standardization, dedup, capping, Star Schema + SQL export)
+|   |-- 03_verify_20_students.py                   (20-student hand-check gate simulating PL/SQL & SQL RANK)
+|-- sql/
+|   |-- 01_ddl_schema.sql                          (Oracle 19c/21c/23ai DDL: 3 tables, constraints, 5 indexes)
+|   |-- 02_load_data.sql                           (725 INSERT statements generated from processed CSVs)
+|   |-- 03_plsql_grade_procedure.sql               (SP_COMPUTE_STUDENT_GRADES(75) + DBMS_OUTPUT audit log)
+|   |-- 04_analytical_queries_and_views.sql        (4 analytical views + topper ties & detainee queries)
+|-- powerbi/
+|   |-- POWERBI_BUILD_GUIDE.md                     (Step-by-step single-page 16:9 & 2-page build blueprint)
+|   |-- dax_measures_and_model.txt                 (Power Query M header fix + all 22 DAX measures)
+|   |-- Student_Dashboard.pbix                     (Power BI Desktop binary workbook)
+|   |-- Student_Dashboard.pbip                     (Power BI Project entry file)
+|   |-- Student_Dashboard.SemanticModel/           (TMDL tables, relationships, _Measures, Risk Status)
+|   |-- Student_Dashboard.Report/                  (PBIR 1920x1080 canvas with 15 validated visuals)
+|-- reports/
+|   |-- problem_statement_and_kpis.md              (KPI definitions & grading precedence rules)
+|   |-- data_quality_report.md                     (Raw vs. processed reconciliation + 20-student gate)
+|   |-- insights_summary.md                        (Executive analytical insights & findings)
+|   |-- demo_video_script.md                       (3-minute walkthrough script)
+|-- submission/
+    |-- HCL_Student_Performance_Submission_Document.doc
+    |-- HCL_Student_Performance_Structure_and_Outputs.doc
+    |-- screenshots/                               (Rendered terminal, ER diagram, chart & dashboard PNGs)</pre>
+
+<br clear="all" style="mso-special-character:line-break;page-break-before:always"/>
+
+<h2>1.2 Module &amp; File Inventory</h2>
+<table>
+  <tr><th>Folder / File</th><th>Layer</th><th>Role &amp; Output Details</th></tr>
+  <tr><td><code>python/01_generate_raw_data.py</code></td><td>Ingestion</td><td>Generates 606 marks rows &amp; 604 attendance rows with duplicates, casing errors, AB/NULL tokens, and <code>-5</code>/<code>108</code> anomalies.</td></tr>
+  <tr><td><code>python/02_clean_and_merge.py</code></td><td>ETL &amp; Modeling</td><td>Standardizes keys, deduplicates, clamps anomalies, computes <code>ROUND_HALF_UP</code> attendance %, writes 3 Star-Schema CSVs + <code>02_load_data.sql</code>.</td></tr>
+  <tr><td><code>python/03_verify_20_students.py</code></td><td>QA Gate</td><td>Verifies 20 edge-case students against Oracle PL/SQL branching &amp; SQL ranking logic (<code>0 discrepancies</code>).</td></tr>
+  <tr><td><code>sql/01_ddl_schema.sql</code></td><td>Oracle DDL</td><td>Creates <code>DIM_STUDENT</code>, <code>DIM_SUBJECT</code>, <code>FACT_STUDENT_PERFORMANCE</code> with PK, FK, UNIQUE, CHECK constraints &amp; 5 indexes.</td></tr>
+  <tr><td><code>sql/02_load_data.sql</code></td><td>Oracle DML</td><td>Loads 725 rows (120 students + 5 subjects + 600 facts) with <code>final_grade</code> initially NULL.</td></tr>
+  <tr><td><code>sql/03_plsql_grade_procedure.sql</code></td><td>Oracle PL/SQL</td><td>Executes <code>SP_COMPUTE_STUDENT_GRADES(75)</code> enforcing <code>AB &rarr; DET &rarr; A+..F</code> and printing <code>DBMS_OUTPUT</code> audit log.</td></tr>
+  <tr><td><code>sql/04_analytical_queries_and_views.sql</code></td><td>Oracle Views</td><td>Creates 4 production views and executes topper-tie, pure-detainee, and section KPI queries.</td></tr>
+  <tr><td><code>powerbi/Student_Dashboard.pbip</code></td><td>BI &amp; Reporting</td><td>Power BI Project containing TMDL model (22 DAX measures + <code>Risk Status</code>) and 15 schema-validated PBIR visuals.</td></tr>
+  <tr><td><code>reports/*.md</code> &amp; <code>diagrams/*</code></td><td>Documentation</td><td>KPI definitions, Data Quality Audit, Insights Summary, Demo Script, and Mermaid/ASCII ER specs.</td></tr>
+</table>
+
+<br clear="all" style="mso-special-character:line-break;page-break-before:always"/>
+
+<!-- Section 2: Star Schema ER Diagram -->
+<h1>2. Star Schema ER Architecture Output</h1>
+<p>Normalized Star Schema deployed identically in Oracle Database 21c XE (<code>XEPDB1</code>) and Power BI Desktop (<code>Student_Dashboard.SemanticModel</code>).</p>
+<div class="figure-box">
+  <img src="screenshots/03_star_schema_er_diagram.png" width="580" height="325"/>
+  <div class="caption">Figure 1: Relational Star Schema Entity-Relationship Diagram (DIM_STUDENT, DIM_SUBJECT, FACT_STUDENT_PERFORMANCE).</div>
+</div>
+
+<br clear="all" style="mso-special-character:line-break;page-break-before:always"/>
+
+<!-- Section 3: Python ETL & 20-Student Gate Screenshot -->
+<h1>3. Python ETL &amp; 20-Student Verification Gate Output</h1>
+<p>Execution output from running <code>01_generate_raw_data.py</code>, <code>02_clean_and_merge.py</code>, and <code>03_verify_20_students.py</code> in the project <code>.venv</code>, confirming 20/20 edge-case matches with zero discrepancies.</p>
+<div class="figure-box">
+  <img src="screenshots/01_python_etl_verification_output.png" width="580" height="411"/>
+  <div class="caption">Figure 2: Terminal Screenshot — Python ETL Audit Summary and Mandatory 20-Student Verification Gate (0 Discrepancies).</div>
+</div>
+
+<br clear="all" style="mso-special-character:line-break;page-break-before:always"/>
+
+<!-- Section 4: Oracle 21c XE Output Screenshot -->
+<h1>4. Oracle 21c XE SQL &amp; PL/SQL Execution Output</h1>
+<p>Live execution output in Oracle Database 21c XE (<code>XEPDB1</code>, schema <code>STUDENT_PERF</code>) showing DDL creation, 725-row load, <code>SP_COMPUTE_STUDENT_GRADES(75)</code> audit log, topper tie handling, and section-level pass rates.</p>
+<div class="figure-box">
+  <img src="screenshots/02_oracle_sql_plsql_output.png" width="580" height="411"/>
+  <div class="caption">Figure 3: Oracle SQL*Plus Output — Star Schema Load, PL/SQL Stored Procedure Audit Log, Topper Ties &amp; Section KPI Summary.</div>
+</div>
+
+<br clear="all" style="mso-special-character:line-break;page-break-before:always"/>
+
+<!-- Section 5: Analytical Charts -->
+<h1>5. Analytical Chart Outputs</h1>
+<p>Data visualizations generated directly from the cleaned Star-Schema dataset (<code>data/processed/fact_student_performance.csv</code>).</p>
+
+<h2>5.1 Subject Performance &amp; Class Section Pass Rates</h2>
+<div class="figure-box">
+  <img src="screenshots/04_subject_and_section_performance.png" width="580" height="231"/>
+  <div class="caption">Figure 4: Subject-wise Average Marks % vs. Attendance % (left) and Class Section Overall Pass Rate % (right; IT-A leads at 85.33%).</div>
+</div>
+
+<h2>5.2 Final Grade Distribution &amp; Attendance vs. Marks Correlation</h2>
+<div class="figure-box">
+  <img src="screenshots/05_grades_and_correlation_scatter.png" width="580" height="239"/>
+  <div class="caption">Figure 5: Grade Distribution across 600 evaluations (left) and Attendance vs. Marks Scatter Plot highlighting 82 pure attendance detainees and 2 clamped anomalies (right).</div>
+</div>
+
+<br clear="all" style="mso-special-character:line-break;page-break-before:always"/>
+
+<!-- Section 6: Power BI Dashboard Output -->
+<h1>6. Power BI Executive Dashboard Output (<code>Student_Dashboard.pbip</code>)</h1>
+<p>Single-page 16:9 (<code>1920 &times; 1080</code>) PBIR executive layout populated in <code>powerbi/Student_Dashboard.Report/</code> with 4 slicers, 5 KPI cards, Subject Combo Chart, Grade Distribution, Scatter Correlation, Trend Chart, and conditionally formatted Student Risk Table.</p>
+<div class="figure-box">
+  <img src="screenshots/06_powerbi_dashboard_preview.png" width="580" height="326"/>
+  <div class="caption">Figure 6: Power BI Executive Dashboard Output showing live KPIs (70.21% Avg Marks, 84.12% Avg Attendance, 80.33% Pass Rate, 18 Absences, 2 Anomalies) and At-Risk Student Table.</div>
+</div>
+
+<hr style="border:1px solid #1E3A8A;margin-top:10pt;"/>
+<div style="text-align:center;font-size:9.5pt;color:#64748B;margin-top:6pt;">
+  Official Repository: <a href="https://github.com/SHIVIKAabesec0682/HCL_project.git">https://github.com/SHIVIKAabesec0682/HCL_project.git</a> &bull; HCL Data Analytics Project &bull; December 2026
+</div>
+
+</body>
+</html>
